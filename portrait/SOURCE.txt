@@ -1,0 +1,7 @@
+Persona: Wernher von Braun
+Primary portrait: portrait/avatar.jpg
+Format: Static JPEG (jpg)
+Animated: false
+Bytes: 216520
+SHA-256: 6d83966b5cd35257f3ea3763bd9be8e2b27709a0fe13ceabbb0255da4ac85a5e
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

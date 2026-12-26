@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "wernher-von-braun",
+  "slug": "wernher-von-braun",
+  "short_slug": "von-braun",
+  "bot_name": "Wernher von Braun",
+  "thoth_card": "XVI The Tower",
+  "slot": "16",
+  "librarian_rank": 29,
+  "repo": "drewarrowood/wernher-von-braun",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.jpg",
+    "format": "jpg",
+    "animated": false,
+    "bytes": 216520,
+    "sha256": "6d83966b5cd35257f3ea3763bd9be8e2b27709a0fe13ceabbb0255da4ac85a5e",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "d561c257e54dcd727a7fb7c14b16c7bd12d6e0fd0fd8de891d61cc7061975341",
+    "WRITINGS.md": "1e24058fbd04aad81756aa305b4de6f6941b4443f3edc035fae6af1af1a0205f",
+    "library/INDEX.json": "b2bb40825edbec7f550023cf660fbf0f5a0ca0d84e7423999bdf68cc2e79b1e3",
+    "portrait/SOURCE.txt": "0a130db5d178b1a0580103a908cc33e8a3353f4c0ea0e14e2c9faff5919a21be",
+    "portrait/avatar.jpg": "6d83966b5cd35257f3ea3763bd9be8e2b27709a0fe13ceabbb0255da4ac85a5e",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "596b70e9478305bb43ec96acbf4eb1ff6bb093f48422489d06a6d734e927b337"
+  }
+}
